@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "learner": {
+    "name": "Kiel",
+    "goals": [
+      "Read, understand and speak everyday Japanese",
+      "Travel and conversation",
+      "Enjoy anime and manga with less reliance on subtitles"
+    ],
+    "routine": "30–45 minutes, six days weekly; 10-minute busy-day option",
+    "preferences": [
+      "One question at a time",
+      "Handwriting practice",
+      "Romaji answers accepted for recognition; paper for kana production"
+    ]
+  },
+  "timezone": "Australia/Brisbane",
+  "last_saved": "2026-12-30",
+  "week": 1,
+  "current_lesson": "Irodori Starter Lesson 1 (in progress)",
+  "completed_study_days": [
+    1,
+    2
+  ],
+  "kana": {
+    "introduced": [
+      "あ",
+      "い",
+      "う",
+      "え",
+      "お",
+      "か",
+      "き",
+      "く",
+      "け",
+      "こ",
+      "さ",
+      "し",
+      "す",
+      "せ",
+      "そ",
+      "た",
+      "ち",
+      "つ",
+      "て",
+      "と"
+    ],
+    "status": "Practiced recognition; mastery not established",
+    "handwriting": "Day 2 practice reported; quality not independently assessed"
+  },
+  "vocabulary": [
+    {
+      "kana": "あい",
+      "reading": "ai",
+      "meaning": "love",
+      "status": "practiced",
+      "next_review": "2026-12-31"
+    },
+    {
+      "kana": "あお",
+      "reading": "ao",
+      "meaning": "blue",
+      "status": "practiced",
+      "next_review": "2026-12-31"
+    },
+    {
+      "kana": "あか",
+      "reading": "aka",
+      "meaning": "red",
+      "status": "practiced",
+      "next_review": "2026-12-31"
+    },
+    {
+      "kana": "いえ",
+      "reading": "ie",
+      "meaning": "house",
+      "status": "practiced",
+      "next_review": "2026-12-31"
+    },
+    {
+      "kana": "えき",
+      "reading": "eki",
+      "meaning": "station",
+      "status": "practiced",
+      "next_review": "2026-12-31"
+    },
+    {
+      "kana": "あさ",
+      "reading": "asa",
+      "meaning": "morning",
+      "status": "practiced",
+      "next_review": "2026-12-31"
+    },
+    {
+      "kana": "て",
+      "reading": "te",
+      "meaning": "hand",
+      "status": "practiced",
+      "next_review": "2026-12-31"
+    },
+    {
+      "kana": "すし",
+      "reading": "sushi",
+      "meaning": "sushi",
+      "status": "practiced",
+      "next_review": "2026-12-31"
+    }
+  ],
+  "greetings": [
+    {
+      "kana": "おはようございます",
+      "meaning": "good morning"
+    },
+    {
+      "kana": "ありがとうございます",
+      "meaning": "thank you"
+    }
+  ],
+  "mistakes": [
+    {
+      "item": "あお / あい",
+      "observed": "Confused blue and love; later corrected"
+    },
+    {
+      "item": "いえ",
+      "observed": "Meaning not consistently recalled; later answered house"
+    },
+    {
+      "item": "T-row introduction",
+      "observed": "Answered ya before ta; exact prompt unavailable"
+    }
+  ],
+  "mastery": {
+    "recognition": "20 kana practiced; exact accuracy unknown",
+    "speaking": "Not independently assessed",
+    "listening": "Not independently assessed",
+    "writing": "Practiced; mastery unknown"
+  },
+  "review_schedule": {
+    "next_review": "2026-12-31",
+    "priority": [
+      "あお",
+      "あい",
+      "いえ",
+      "たちつてと"
+    ],
+    "intervals_days": [
+      1,
+      3,
+      7,
+      14
+    ],
+    "policy": "Proposed intervals; reset errors to one day and advance only after correct recall."
+  },
+  "next_lesson": {
+    "day": 3,
+    "review_first": true,
+    "new_kana": [
+      "なにぬねの",
+      "はひふへほ"
+    ],
+    "tasks": [
+      "Shuffled recognition",
+      "Handwriting",
+      "Words and greetings",
+      "Listening and speaking practice"
+    ]
+  },
+  "history": [
+    "history/2026-12-29-day01.md",
+    "history/2026-12-30-day02.md"
+  ],
+  "migration_note": "Imported from available prior lesson response summaries; exact scores and original prompts unavailable. No full transcripts retained."
+}
