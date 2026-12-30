@@ -128,10 +128,18 @@
     {
       "item": "T-row introduction",
       "observed": "Answered ya before ta; exact prompt unavailable"
+    },
+    {
+      "item": "う / く",
+      "observed": "Day 1 confused u with ku once; corrected on retest"
+    },
+    {
+      "item": "えき",
+      "observed": "Day 1 forgot meaning once; corrected on retest"
     }
   ],
   "mastery": {
-    "recognition": "20 kana practiced; exact accuracy unknown",
+    "recognition": "20 kana practiced; Day 1 all 10 shuffled kana correctly recognised; Day 2 exact accuracy unknown",
     "speaking": "Not independently assessed",
     "listening": "Not independently assessed",
     "writing": "Practiced; mastery unknown"
@@ -142,7 +150,10 @@
       "あお",
       "あい",
       "いえ",
-      "たちつてと"
+      "たちつてと",
+      "う",
+      "く",
+      "えき"
     ],
     "intervals_days": [
       1,
@@ -170,5 +181,18 @@
     "history/2026-12-29-day01.md",
     "history/2026-12-30-day02.md"
   ],
-  "migration_note": "Imported from available prior lesson response summaries; exact scores and original prompts unavailable. No full transcripts retained."
+  "migration_note": "Day 1 results reconciled with original lesson checkpoint; Day 2 exact score and some original prompts unavailable. No full transcripts retained.",
+  "session_results": {
+    "day1": {
+      "date": "2026-12-29",
+      "correct": 28,
+      "total": 30,
+      "final_correct": 5,
+      "final_total": 5
+    },
+    "day2": {
+      "date": "2026-12-30",
+      "accuracy": null
+    }
+  }
 }
