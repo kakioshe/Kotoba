@@ -57,7 +57,17 @@
       "ほ"
     ],
     "status": "30 introduced; previous 20 recognised 20/20; new 9/10 first attempt, mixed 20/20",
-    "handwriting": "Day 3 photo assessed: ten new kana legible; stroke order and unaided production unverified"
+    "handwriting": "Day 3 photo assessed: ten new kana legible; stroke order and unaided production unverified",
+    "self_reported_weak": [
+      "せ",
+      "そ",
+      "へ",
+      "て",
+      "と",
+      "ぬ",
+      "ね",
+      "ほ"
+    ]
   },
   "vocabulary": [
     {
@@ -216,8 +226,14 @@
   "review_schedule": {
     "next_review": "2027-01-01",
     "priority": [
+      "せ",
+      "そ",
+      "へ",
+      "て",
+      "と",
       "ぬ",
       "ね",
+      "ほ",
       "あか",
       "ねこ",
       "いぬ",
@@ -244,6 +260,7 @@
       "やゆよ"
     ],
     "tasks": [
+      "Priority kana recognition and handwriting from memory",
       "Shuffled recognition",
       "Handwriting",
       "Reading aloud",
