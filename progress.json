@@ -15,12 +15,13 @@
     ]
   },
   "timezone": "Australia/Brisbane",
-  "last_saved": "2026-12-30",
+  "last_saved": "2026-12-31",
   "week": 1,
   "current_lesson": "Irodori Starter Lesson 1 (in progress)",
   "completed_study_days": [
     1,
-    2
+    2,
+    3
   ],
   "kana": {
     "introduced": [
@@ -43,25 +44,35 @@
       "ち",
       "つ",
       "て",
-      "と"
+      "と",
+      "な",
+      "に",
+      "ぬ",
+      "ね",
+      "の",
+      "は",
+      "ひ",
+      "ふ",
+      "へ",
+      "ほ"
     ],
-    "status": "Practiced recognition; mastery not established",
-    "handwriting": "Day 2 practice reported; quality not independently assessed"
+    "status": "30 introduced; previous 20 recognised 20/20; new 9/10 first attempt, mixed 20/20",
+    "handwriting": "Day 3 photo assessed: ten new kana legible; stroke order and unaided production unverified"
   },
   "vocabulary": [
     {
       "kana": "あい",
       "reading": "ai",
       "meaning": "love",
-      "status": "practiced",
-      "next_review": "2026-12-31"
+      "status": "recalled correctly Day 3",
+      "next_review": "2027-01-03"
     },
     {
       "kana": "あお",
       "reading": "ao",
       "meaning": "blue",
-      "status": "practiced",
-      "next_review": "2026-12-31"
+      "status": "recalled correctly Day 3",
+      "next_review": "2027-01-03"
     },
     {
       "kana": "あか",
@@ -74,36 +85,78 @@
       "kana": "いえ",
       "reading": "ie",
       "meaning": "house",
-      "status": "practiced",
-      "next_review": "2026-12-31"
+      "status": "recalled correctly Day 3",
+      "next_review": "2027-01-03"
     },
     {
       "kana": "えき",
       "reading": "eki",
       "meaning": "station",
-      "status": "practiced",
-      "next_review": "2026-12-31"
+      "status": "recalled correctly Day 3",
+      "next_review": "2027-01-03"
     },
     {
       "kana": "あさ",
       "reading": "asa",
       "meaning": "morning",
-      "status": "practiced",
-      "next_review": "2026-12-31"
+      "status": "recalled correctly Day 3",
+      "next_review": "2027-01-03"
     },
     {
       "kana": "て",
       "reading": "te",
       "meaning": "hand",
-      "status": "practiced",
-      "next_review": "2026-12-31"
+      "status": "recalled correctly Day 3",
+      "next_review": "2027-01-03"
     },
     {
       "kana": "すし",
       "reading": "sushi",
       "meaning": "sushi",
-      "status": "practiced",
-      "next_review": "2026-12-31"
+      "status": "recalled correctly Day 3",
+      "next_review": "2027-01-03"
+    },
+    {
+      "kana": "ねこ",
+      "reading": "neko",
+      "meaning": "cat",
+      "status": "recalled correctly Day 3",
+      "next_review": "2027-01-01"
+    },
+    {
+      "kana": "いぬ",
+      "reading": "inu",
+      "meaning": "dog",
+      "status": "recalled correctly Day 3",
+      "next_review": "2027-01-01"
+    },
+    {
+      "kana": "はな",
+      "reading": "hana",
+      "meaning": "flower/nose",
+      "status": "recalled correctly Day 3",
+      "next_review": "2027-01-01"
+    },
+    {
+      "kana": "ふね",
+      "reading": "fune",
+      "meaning": "boat/ship",
+      "status": "recalled correctly Day 3",
+      "next_review": "2027-01-01"
+    },
+    {
+      "kana": "ほし",
+      "reading": "hoshi",
+      "meaning": "star",
+      "status": "recalled correctly Day 3",
+      "next_review": "2027-01-01"
+    },
+    {
+      "kana": "なつ",
+      "reading": "natsu",
+      "meaning": "summer",
+      "status": "recalled correctly Day 3",
+      "next_review": "2027-01-01"
     }
   ],
   "greetings": [
@@ -114,6 +167,14 @@
     {
       "kana": "ありがとうございます",
       "meaning": "thank you"
+    },
+    {
+      "kana": "こんにちは",
+      "meaning": "hello/good afternoon"
+    },
+    {
+      "kana": "こんばんは",
+      "meaning": "good evening"
     }
   ],
   "mistakes": [
@@ -136,24 +197,36 @@
     {
       "item": "えき",
       "observed": "Day 1 forgot meaning once; corrected on retest"
+    },
+    {
+      "item": "ぬ / ね",
+      "observed": "Day 3 initially read ぬ as ne; corrected and subsequent mixed recall correct"
+    },
+    {
+      "item": "おなか / おはなし",
+      "observed": "Optional meanings guessed incorrectly; corrected, not scored"
     }
   ],
   "mastery": {
-    "recognition": "20 kana practiced; Day 1 all 10 shuffled kana correctly recognised; Day 2 exact accuracy unknown",
+    "recognition": "30 introduced; previous 20 recognised 20/20; new 9/10 first attempt, mixed 20/20",
     "speaking": "Not independently assessed",
     "listening": "Not independently assessed",
-    "writing": "Practiced; mastery unknown"
+    "writing": "Day 3 photo assessed: ten new kana legible; stroke order and unaided production unverified"
   },
   "review_schedule": {
-    "next_review": "2026-12-31",
+    "next_review": "2027-01-01",
     "priority": [
-      "あお",
-      "あい",
-      "いえ",
-      "たちつてと",
-      "う",
-      "く",
-      "えき"
+      "ぬ",
+      "ね",
+      "あか",
+      "ねこ",
+      "いぬ",
+      "はな",
+      "ふね",
+      "ほし",
+      "なつ",
+      "こんにちは",
+      "こんばんは"
     ],
     "intervals_days": [
       1,
@@ -164,22 +237,23 @@
     "policy": "Proposed intervals; reset errors to one day and advance only after correct recall."
   },
   "next_lesson": {
-    "day": 3,
+    "day": 4,
     "review_first": true,
     "new_kana": [
-      "なにぬねの",
-      "はひふへほ"
+      "まみむめも",
+      "やゆよ"
     ],
     "tasks": [
       "Shuffled recognition",
       "Handwriting",
-      "Words and greetings",
-      "Listening and speaking practice"
+      "Reading aloud",
+      "Listening and speaking"
     ]
   },
   "history": [
     "history/2026-12-29-day01.md",
-    "history/2026-12-30-day02.md"
+    "history/2026-12-30-day02.md",
+    "history/2026-12-31-day03.md"
   ],
   "migration_note": "Day 1 results reconciled with original lesson checkpoint; Day 2 exact score and some original prompts unavailable. No full transcripts retained.",
   "session_results": {
@@ -193,6 +267,19 @@
     "day2": {
       "date": "2026-12-30",
       "accuracy": null
+    },
+    "day3": {
+      "date": "2026-12-31",
+      "correct": 72,
+      "total": 73,
+      "previous_kana": "20/20",
+      "previous_vocabulary": "7/7",
+      "new_kana_first": "9/10",
+      "correction": "1/1",
+      "mixed": "20/20",
+      "new_vocabulary": "6/6",
+      "reading": "5/5",
+      "greetings": "4/4"
     }
   }
 }
